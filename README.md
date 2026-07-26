@@ -1,2 +1,7 @@
 # github-practice
-learning github step by step
+## About Me
+
+Hello!
+My name is Lohitha.
+I am learning Python and GitHub.
+This is my first GitHub repository.
